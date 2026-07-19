@@ -2,7 +2,7 @@
  * File Name: Anniversary.cs
  * Description: Data models representing a single anniversary record and its mailing address.
  * Date Created: 2026-07-06
- * Author: Milana Meftakhutdinova (ID: 1198436)
+ * Author: Milana Meftakhutdinova
  */
 
 namespace MilanaAnniversaryMinder

@@ -3,7 +3,7 @@
  * Description: Runs the application's main loop, loading and saving anniversary data and routing user 
  *              commands (select, add, list upcoming, quit) to the right action.
  * Date Created: 2026-07-06
- * Author: Milana Meftakhutdinova (ID: 1198436)
+ * Author: Milana Meftakhutdinova
  */
 
 using System.Text.Json;

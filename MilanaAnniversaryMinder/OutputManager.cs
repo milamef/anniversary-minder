@@ -3,7 +3,7 @@
  * Description: Handles all console display and user input for viewing, adding, editing, deleting, and 
  *              listing anniversaries; also included JSON schema validation against the entered data.
  * Date Created: 2026-07-06
- * Author: Milana Meftakhutdinova (ID: 1198436)
+ * Author: Milana Meftakhutdinova
  */
 
 using Newtonsoft.Json.Linq;
