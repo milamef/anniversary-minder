@@ -1,0 +1,51 @@
+﻿[
+  {
+    "Celebrants": "Maria and Tom Thompson",
+    "AnniversaryDate": "1986-07-09",
+    "AnniversaryType": "wedding",
+    "Description": "40th wedding anniversary celebration for Maria and Tom.",
+    "Email": "tom_thompson@gmail.com",
+    "Phone": "519-321-6416",
+    "Address": {
+      "StreetAddress": "107 Dundas St.",
+      "Municipality": "London",
+      "Province": "ON",
+      "PostalCode": "N5V 1G4"
+    }
+  },
+  {
+    "Celebrants": "Aiden McClain",
+    "AnniversaryDate": "2006-02-22",
+    "AnniversaryType": "birthday",
+    "Description": "Aiden's 20th birthday party."
+  },
+  {
+    "Celebrants": "Elizabeth Williams",
+    "AnniversaryDate": "2010-09-01",
+    "AnniversaryType": "graduation",
+    "Email": "e_williams@fanshaweonline.ca"
+  },
+  {
+    "Celebrants": "The Estate of Bryson Fournier",
+    "AnniversaryDate": "1999-10-05",
+    "AnniversaryType": "death",
+    "Description": "Annual remembrance for Bryson  Fournier.",
+    "Address": {
+      "Municipality": "Halifax",
+      "Province": "NS"
+    }
+  },
+  {
+    "Celebrants": "Local Community Choir",
+    "AnniversaryDate": "2005-05-30",
+    "AnniversaryType": "other",
+    "Description": "20th anniversary of the choir's founding.",
+    "Phone": "226-531-0312",
+    "Address": {
+      "StreetAddress": "88 Clark Rd.",
+      "Municipality": "Edmonton",
+      "Province": "AB",
+      "PostalCode": "T5J 2H7"
+    }
+  }
+]

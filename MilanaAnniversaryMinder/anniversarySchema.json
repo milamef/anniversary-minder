@@ -1,0 +1,63 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Anniversary",
+  "description": "Schema describes an anniversary event (birthday, wedding, etc.)",
+  "type": "object",
+  "properties": {
+    "Celebrants": {
+      "description": "The name or names of the celebrant(s) (i.e. the person/people celebrating the anniversary)",
+      "type": "string"
+    },
+    "AnniversaryDate": {
+      "description": "The original date of the anniversary event",
+      "type": "string",
+      "format": "date"
+    },
+    "AnniversaryType": {
+      "description": "Explains what type of anniversary it is",
+      "type": "string",
+      "enum": [ "birthday", "death", "graduation", "wedding", "other" ]
+    },
+    "Description": {
+      "description": "An optional description of the anniversary",
+      "type": "string"
+    },
+    "Email": {
+      "description": "An email address for celebrant(s)",
+      "type": "string",
+      "format": "email"
+    },
+    "Phone": {
+      "description": "A phone number to contact the celebrant(s)",
+      "type": "string",
+      "pattern": "^[0-9]{3}-[0-9]{3}-[0-9]{4}$"
+    },
+    "Address": {
+      "description": "A mailing address to contact the celebrant(s)",
+      "type": "object",
+      "properties": {
+        "StreetAddress": {
+          "description": "E.g. 130 Dundas St.",
+          "type": "string"
+        },
+        "Municipality": {
+          "description": "E.g. London",
+          "type": "string"
+        },
+        "Province": {
+          "description": "A 2-character abbreviation for the province of residence",
+          "type": "string",
+          "enum": [ "AB", "NU", "BC", "ON", "MN", "PE", "NB", "QC", "NL", "SK", "NS", "YT", "NT" ]
+        },
+        "PostalCode": {
+          "description": "A Canadian postal code",
+          "type": "string",
+          "pattern": "^[A-Z][0-9][A-Z] [0-9][A-Z][0-9]$"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [ "Celebrants", "AnniversaryDate", "AnniversaryType" ],
+  "additionalProperties": false
+}

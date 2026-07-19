@@ -1,0 +1,8 @@
+﻿{
+  "profiles": {
+    "MilanaAnniversaryMinder": {
+      "commandName": "Project",
+      "workingDirectory": "./"
+    }
+  }
+}
